@@ -1,0 +1,8 @@
+name: astrbot_plugin_mcsr_rank
+display_name: MCSR Ranked 查询
+desc: 查询 MCSR Ranked 玩家的 ELO、排名、赛季结算分与最近一场排位对局。指令直出，不经过大模型。
+short_desc: MCSR Ranked 玩家数据查询（/bind /elo /match）
+version: 1.1.0
+author: 鲸鲸
+repo: https://github.com/yanzineko/astrbot_plugin_mcsr_rank
+astrbot_version: ">=4.16"

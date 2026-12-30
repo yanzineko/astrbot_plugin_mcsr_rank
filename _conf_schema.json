@@ -1,0 +1,11 @@
+{
+  "platform_ids": {
+    "description": "只允许这些平台使用（留空 = 全部平台）",
+    "type": "list",
+    "items": {
+      "type": "string"
+    },
+    "default": [],
+    "hint": "填 AstrBot 里的平台 ID（面板「消息平台」里每条配置的 id）。留空表示所有平台都会响应 /bind /elo /match；填了就只在这些平台响应，其他平台的同名指令会被静默忽略。"
+  }
+}
